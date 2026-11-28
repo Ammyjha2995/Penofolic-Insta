@@ -1,0 +1,28 @@
+{
+ "at": "2026-11-28T21:15:36.293343+00:00",
+ "folder": "queue/2026-11-29-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "dfd97e957a7c"
+ ],
+ "titles": [
+  "India sees robust growth momentum, flags El Nino, West Asia risks"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "asia",
+    "flags",
+    "growth",
+    "momentum",
+    "nino",
+    "risks",
+    "robust",
+    "sees",
+    "west"
+   ]
+  }
+ ]
+}
