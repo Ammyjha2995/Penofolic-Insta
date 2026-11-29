@@ -1,0 +1,62 @@
+{
+ "at": "2026-11-29T09:21:16.868679+00:00",
+ "folder": "queue/2026-11-29-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "7f9be05f3149",
+  "7f9be05f3149",
+  "8c0246d4a632",
+  "c52eadb8b625"
+ ],
+ "titles": [
+  "India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global",
+  "Centre may have to trim capex to meet FY27 fiscal deficit target: NIPFP",
+  "How Burnham’s 10-year plan can turn more happiness into higher growth"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "2027",
+    "asia",
+    "economic",
+    "global",
+    "growth",
+    "lead",
+    "pacific",
+    "vietnam"
+   ]
+  },
+  {
+   "cat": "Fiscal",
+   "words": [
+    "capex",
+    "centre",
+    "deficit",
+    "fiscal",
+    "fy27",
+    "may",
+    "meet",
+    "nipfp",
+    "target",
+    "trim"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "burnham",
+    "can",
+    "growth",
+    "happiness",
+    "higher",
+    "how",
+    "more",
+    "plan",
+    "turn",
+    "year"
+   ]
+  }
+ ]
+}
