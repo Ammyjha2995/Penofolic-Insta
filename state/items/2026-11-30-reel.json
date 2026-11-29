@@ -1,0 +1,30 @@
+{
+ "at": "2026-11-29T21:27:16.240749+00:00",
+ "folder": "queue/2026-11-30-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "f9bdb52a8184"
+ ],
+ "titles": [
+  "Q2 GDP data: Why an 8% headline growth number doesn’t tell the full story of India’s economy"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "data",
+    "doesn",
+    "economy",
+    "full",
+    "gdp",
+    "growth",
+    "headline",
+    "number",
+    "story",
+    "tell",
+    "why"
+   ]
+  }
+ ]
+}
