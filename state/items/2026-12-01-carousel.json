@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-01T18:02:36.246296+00:00",
+ "folder": "queue/2026-12-01-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "0bf13f56acea",
+  "5d6f61d6285b",
+  "0e97709b1f65",
+  "ff1743aca2a1"
+ ],
+ "titles": [
+  "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+  "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+  "Below-inflation public sector pay would be a 'disgrace', union says"
+ ],
+ "topics": [
+  {
+   "cat": "Markets",
+   "words": [
+    "2026",
+    "april",
+    "billion",
+    "during",
+    "exchange",
+    "foreign",
+    "increase",
+    "nominal",
+    "rbi",
+    "reserves",
+    "september",
+    "sources",
+    "terms",
+    "variation"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "2026",
+    "balance",
+    "developments",
+    "during",
+    "july",
+    "payments",
+    "quarter",
+    "second",
+    "september"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "below",
+    "disgrace",
+    "inflation",
+    "pay",
+    "public",
+    "sector",
+    "union",
+    "would"
+   ]
+  }
+ ]
+}
