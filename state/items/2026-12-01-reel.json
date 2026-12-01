@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-01T04:09:51.436166+00:00",
+ "folder": "queue/2026-12-01-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "e062e4b51b9f"
+ ],
+ "titles": [
+  "50-bps RBI hike on the cards? Inflation and growth fuel debate"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "bps",
+    "cards",
+    "debate",
+    "fuel",
+    "growth",
+    "hike",
+    "inflation",
+    "rbi"
+   ]
+  }
+ ]
+}
