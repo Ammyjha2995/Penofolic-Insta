@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-02T23:20:07.868227+00:00",
+ "folder": "queue/2026-12-03-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "67a07660e454",
+  "dc22ae51c54c",
+  "b50e59a6790a"
+ ],
+ "titles": [
+  "India's next big growth cycle could bring Rs 155 lakh crore in investments by 2031: Crisil",
+  "Gold (XAUUSD) & Silver Price Forecast: Gold Eyes $3,571 Support as Fed Hike Odds Build",
+  "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates"
+ ],
+ "topics": [
+  {
+   "cat": "Infrastructure",
+   "words": [
+    "155",
+    "2031",
+    "big",
+    "bring",
+    "could",
+    "crisil",
+    "cycle",
+    "growth",
+    "investments",
+    "next"
+   ]
+  },
+  {
+   "cat": "Markets",
+   "words": [
+    "571",
+    "build",
+    "eyes",
+    "fed",
+    "forecast",
+    "gold",
+    "hike",
+    "odds",
+    "price",
+    "silver",
+    "support",
+    "xauusd"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "australia",
+    "estimates",
+    "growth",
+    "low",
+    "missing",
+    "more",
+    "quarter",
+    "slows",
+    "than",
+    "third",
+    "year"
+   ]
+  }
+ ]
+}
