@@ -1,0 +1,42 @@
+{
+ "type": "reel",
+ "date": "2 December 2026",
+ "caption": "10.4%: Private capex gathers steam as govt takes foot off the pedal\n\n• Private investment cycle appears to be strengthening as gross fixed capital formation grew 10.4% year-on-year in the September quarter and…\n\nContext:\n• Economists credit this to steady demand, healthier corporate balance sheets and high capacity use.\n\nSource: Mint · 2 December 2026\nFollow for daily economics, explained. Not investment advice.\n\n#Penofolic #Investment #FDI #IndianEconomy #UPSCEconomy",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "slides": [
+  "cover.jpg"
+ ],
+ "scenes": [
+  [
+   "hook",
+   4.5
+  ],
+  [
+   "what",
+   12.0
+  ],
+  [
+   "context",
+   12.0
+  ],
+  [
+   "ring",
+   11.5
+  ],
+  [
+   "outro",
+   5.0
+  ]
+ ],
+ "stories": [
+  {
+   "hook": "Private capex gathers steam as govt takes foot off the pedal",
+   "sources": [
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+   "title": "Private capex gathers steam as govt takes foot off the pedal"
+  }
+ ]
+}

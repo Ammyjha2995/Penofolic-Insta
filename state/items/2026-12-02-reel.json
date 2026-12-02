@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-02T12:01:08.225103+00:00",
+ "folder": "queue/2026-12-02-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "e7b1a0658e2c"
+ ],
+ "titles": [
+  "Private capex gathers steam as govt takes foot off the pedal"
+ ],
+ "topics": [
+  {
+   "cat": "Investment",
+   "words": [
+    "capex",
+    "foot",
+    "gathers",
+    "off",
+    "pedal",
+    "private",
+    "steam",
+    "takes"
+   ]
+  }
+ ]
+}
