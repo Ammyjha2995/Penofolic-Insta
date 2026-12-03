@@ -1,0 +1,29 @@
+{
+ "at": "2026-12-03T16:03:59.984468+00:00",
+ "folder": "queue/2026-12-03-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "2483ffb5b808"
+ ],
+ "titles": [
+  "Gold hits two-week high amid risk aversion, US employment data in focus"
+ ],
+ "topics": [
+  {
+   "cat": "Jobs",
+   "words": [
+    "aversion",
+    "data",
+    "employment",
+    "focus",
+    "gold",
+    "high",
+    "hits",
+    "risk",
+    "two",
+    "week"
+   ]
+  }
+ ]
+}
