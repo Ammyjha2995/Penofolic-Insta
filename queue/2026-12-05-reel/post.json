@@ -1,0 +1,42 @@
+{
+ "type": "reel",
+ "date": "5 December 2026",
+ "caption": "4%: US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data…\n\n• US employers cut 6,000 jobs in November, falling short of expectations, while unemployment declined to 4%.\n\nContext:\n• Moderate wage growth and a shrinking labour force complicate assessments of labour-market strength, as AI investment and…\n\nSource: Mint · 5 December 2026\nFollow for daily economics, explained. Not investment advice.\n\n#Penofolic #Jobs #Employment #IndianEconomy #UPSCEconomy",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "slides": [
+  "cover.jpg"
+ ],
+ "scenes": [
+  [
+   "hook",
+   4.5
+  ],
+  [
+   "what",
+   14.11
+  ],
+  [
+   "context",
+   10.94
+  ],
+  [
+   "ring",
+   10.44
+  ],
+  [
+   "outro",
+   5.0
+  ]
+ ],
+ "stories": [
+  {
+   "hook": "US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data…",
+   "sources": [
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/us-economy-unexpectedly-sheds-jobs-in-november-but-unemployment-rate-falls-to-4-what-the-latest-jobs-data-reveal-11796394646064.html",
+   "title": "US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data reveal"
+  }
+ ]
+}
