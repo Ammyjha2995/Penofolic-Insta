@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-04T02:30:52.420307+00:00",
+ "folder": "queue/2026-12-04-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "7bd3d472eece",
+  "e52907e32aff",
+  "000b6e0d6f8e",
+  "357fb7630bdb"
+ ],
+ "titles": [
+  "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+  "India’s service sector growth accelerates to five-month high in November, PMI Survey shows",
+  "Trump says he received phone call from Warsh ahead of Fed meeting"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "demand",
+    "domestic",
+    "export",
+    "high",
+    "hits",
+    "month",
+    "november",
+    "pmi",
+    "rebound",
+    "services"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "accelerates",
+    "five",
+    "growth",
+    "high",
+    "month",
+    "november",
+    "pmi",
+    "sector",
+    "service",
+    "shows",
+    "survey"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "ahead",
+    "call",
+    "fed",
+    "meeting",
+    "phone",
+    "received",
+    "trump",
+    "warsh"
+   ]
+  }
+ ]
+}

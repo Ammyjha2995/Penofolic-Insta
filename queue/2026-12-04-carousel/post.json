@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "4 December 2026",
+ "caption": "India's services PMI hits 5-month high in November as domestic and export demand rebound\n\nThe Daily Brief · 4 December 2026\n\n1. India's services PMI hits 5-month high in November as domestic and export demand rebound (Economic Times)\n2. India’s service sector growth accelerates to five-month high in November, PMI Survey shows (BusinessLine, Mint)\n3. Trump says he received phone call from Warsh ahead of Fed meeting (CNBC)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #GDP #EconomicGrowth #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+   "hook": "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+   "points": [
+    "In November, India's services sector surged to a five-month peak as demand escalated, reflected by a Services Purchasing Managers' Index of 56.0."
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "india",
+   "sources": [
+    "Economic Times"
+   ],
+   "link": "https://economictimes.indiatimes.com/news/economy/indicators/indias-services-pmi-hits-5-month-high-in-november-as-domestic-and-export-demand-rebound-pmi-shows/articleshow/136402572.cms",
+   "score": 15.09,
+   "trending": false
+  },
+  {
+   "title": "India’s service sector growth accelerates to five-month high in November, PMI Survey shows",
+   "hook": "India’s service sector growth accelerates to five-month high in November, PMI Survey shows",
+   "points": [
+    "Stronger new orders and a recovery in export demand lifted services activity, while hiring stalled after 10 months of job creation and input cost…"
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "india",
+   "sources": [
+    "BusinessLine",
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/indias-service-sector-growth-accelerates-to-five-month-high-in-november-pmi-survey-shows-11796276623591.html",
+   "score": 13.67,
+   "trending": false
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "hook": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "points": [
+    "Trump said the pair discussed the economy and the labor market."
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "world",
+   "sources": [
+    "CNBC"
+   ],
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "score": 6.15,
+   "trending": false
+  }
+ ]
+}
