@@ -1,0 +1,62 @@
+{
+ "at": "2026-12-05T09:43:57.565356+00:00",
+ "folder": "queue/2026-12-05-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "1d80578a6b84",
+  "98985bdc5d60",
+  "1311fc5d5814"
+ ],
+ "titles": [
+  "Markets end higher amid volatility; RBI rate hike, rupee volatility keep investors on edge",
+  "OECD raises India’s FY27 GDP growth to 7.5%",
+  "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "edge",
+    "end",
+    "higher",
+    "hike",
+    "investors",
+    "keep",
+    "markets",
+    "rate",
+    "rbi",
+    "rupee",
+    "volatility"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "fy27",
+    "gdp",
+    "growth",
+    "oecd",
+    "raises"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "buffers",
+    "could",
+    "economy",
+    "global",
+    "growth",
+    "hamper",
+    "oecd",
+    "off",
+    "sell",
+    "thin",
+    "warns",
+    "wearing",
+    "world"
+   ]
+  }
+ ]
+}
