@@ -1,0 +1,61 @@
+{
+ "type": "carousel",
+ "date": "6 December 2026",
+ "caption": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026\n\nThe Daily Brief · 6 December 2026\n\n1. RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026 (RBI)\n2. Macro & Markets: What would it take for the Fed to raise rates more than markets expect? (Forex Factory)\n3. AI is changing the labor market — even if it’s not killing jobs (CNBC, Forex Factory)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+   "hook": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+   "points": [
+    "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "RBI"
+   ],
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
+   "score": 14.5,
+   "trending": false
+  },
+  {
+   "title": "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?",
+   "hook": "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?",
+   "points": [],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "Forex Factory"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWcwMEpvTkZrM1FpVEMwVnJTZk1CWGxHc2REV0pFZ05ELTZCRHR2N3VBVVNiWlFmaDRKbTlWZ0hZc2ZzdDVpd2RwXzR6NTA4cU9WSHVtbHZGdG9VOW5pOFdHZlR0ME9UY2ZVS1BQYWhLWjk5eVNnbzhrWjFlemNidEdrYjPSAYoBQVVfeXFMUGRWdzdUbXM4YWU4SzAxd2hNLWtQQnpiY2llR3hQRXZoTkdvN24zRjhobmN2SHg5amhOMjI3NWNhTEhMbmpON25KenRUMjViY01WdmdjR3VQdEpINkRTMWlxOHljT2hOTDlObDRIV0ZxUFRfbTUtVkJhWXh3SnA3VEZYRHNFTnVVOWt3?oc=5",
+   "score": 14.38,
+   "trending": false
+  },
+  {
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "hook": "AI is changing the labor market — even if it’s not killing jobs",
+   "points": [
+    "AI has not caused massive U.S."
+   ],
+   "why": "",
+   "category": "Jobs",
+   "region": "world",
+   "sources": [
+    "CNBC",
+    "Forex Factory"
+   ],
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "score": 7.39,
+   "trending": false
+  }
+ ]
+}

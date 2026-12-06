@@ -1,0 +1,64 @@
+{
+ "at": "2026-12-06T09:26:22.784778+00:00",
+ "folder": "queue/2026-12-06-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "5b158e0b6903",
+  "f467db84503e",
+  "9e249bc5a6b5",
+  "9e249bc5a6b5"
+ ],
+ "titles": [
+  "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+  "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?",
+  "AI is changing the labor market — even if it’s not killing jobs"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2026",
+    "auction",
+    "conduct",
+    "december",
+    "laf",
+    "overnight",
+    "rate",
+    "rbi",
+    "repo",
+    "under",
+    "variable",
+    "vrr"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "expect",
+    "fed",
+    "macro",
+    "markets",
+    "more",
+    "raise",
+    "rates",
+    "take",
+    "than",
+    "what",
+    "would"
+   ]
+  },
+  {
+   "cat": "Jobs",
+   "words": [
+    "changing",
+    "even",
+    "jobs",
+    "killing",
+    "labor",
+    "market",
+    "not"
+   ]
+  }
+ ]
+}
