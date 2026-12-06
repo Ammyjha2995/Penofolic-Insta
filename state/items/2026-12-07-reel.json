@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-06T21:28:36.752965+00:00",
+ "folder": "queue/2026-12-07-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "fac1beae4ada"
+ ],
+ "titles": [
+  "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "ahead",
+    "among",
+    "crude",
+    "dalal",
+    "factors",
+    "fomc",
+    "key",
+    "meet",
+    "oil",
+    "prices",
+    "street",
+    "watch",
+    "week"
+   ]
+  }
+ ]
+}
