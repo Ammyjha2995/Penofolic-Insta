@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-07T10:28:39.487081+00:00",
+ "folder": "queue/2026-12-07-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "8f87eb797c7a",
+  "488b5c3fee37",
+  "1e2df7b1e78a"
+ ],
+ "titles": [
+  "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD",
+  "RBI releases data on ECB / FCCB / RDB for October 2026",
+  "Warning ticket prices will rise if more budget airlines collapse"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "aud",
+    "australian",
+    "cpi",
+    "dollar",
+    "fed",
+    "outlook",
+    "raise",
+    "rba",
+    "stakes",
+    "usd"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2026",
+    "data",
+    "ecb",
+    "fccb",
+    "october",
+    "rbi",
+    "rdb",
+    "releases"
+   ]
+  },
+  {
+   "cat": "Fiscal",
+   "words": [
+    "airlines",
+    "budget",
+    "collapse",
+    "more",
+    "prices",
+    "rise",
+    "ticket",
+    "warning",
+    "will"
+   ]
+  }
+ ]
+}
