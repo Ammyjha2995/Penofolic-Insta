@@ -1,0 +1,29 @@
+{
+ "at": "2026-12-08T03:09:55.784521+00:00",
+ "folder": "queue/2026-12-08-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "682f66ae1701"
+ ],
+ "titles": [
+  "India retail inflation seen rising to 6.33% in November as food prices harden: UBI"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "33%",
+    "food",
+    "harden",
+    "inflation",
+    "november",
+    "prices",
+    "retail",
+    "rising",
+    "seen",
+    "ubi"
+   ]
+  }
+ ]
+}
