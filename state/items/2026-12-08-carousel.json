@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-08T12:20:30.513901+00:00",
+ "folder": "queue/2026-12-08-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "c93a5263ecd2",
+  "62c73cab5732",
+  "ec2fd92e3cf3"
+ ],
+ "titles": [
+  "India-UK Trade Deal Row: Scotch Imports Get Relief, Here's What Changed",
+  "Fed preview: Three things to watch beyond the rate decision",
+  "Fed survey: After a December hike, inflation worries point to another one by spring"
+ ],
+ "topics": [
+  {
+   "cat": "Trade",
+   "words": [
+    "changed",
+    "deal",
+    "get",
+    "here",
+    "imports",
+    "relief",
+    "row",
+    "scotch",
+    "trade",
+    "what"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "beyond",
+    "decision",
+    "fed",
+    "preview",
+    "rate",
+    "things",
+    "three",
+    "watch"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "another",
+    "december",
+    "fed",
+    "hike",
+    "inflation",
+    "one",
+    "point",
+    "spring",
+    "survey",
+    "worries"
+   ]
+  }
+ ]
+}
