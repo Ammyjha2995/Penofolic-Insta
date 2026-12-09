@@ -1,0 +1,28 @@
+{
+ "at": "2026-12-09T00:18:43.283361+00:00",
+ "folder": "queue/2026-12-09-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "53b74e24cbac"
+ ],
+ "titles": [
+  "Private capex to lead India’s next growth phase as consumption moderates: UBS"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "capex",
+    "consumption",
+    "growth",
+    "lead",
+    "moderates",
+    "next",
+    "phase",
+    "private",
+    "ubs"
+   ]
+  }
+ ]
+}
