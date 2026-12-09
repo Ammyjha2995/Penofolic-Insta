@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "9 December 2026",
+ "caption": "7.1%: ADB raises India's growth forecast to 7.1% on household spending, infra investment\n\nThe Daily Brief · 9 December 2026\n\n1. ADB raises India's growth forecast to 7.1% on household spending, infra investment (BusinessLine)\n2. Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report (Economic Times)\n3. One job for every £13m: analysis raises questions over local benefits of datacentre investment (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #GDP #EconomicGrowth #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "ADB raises India's growth forecast to 7.1% on household spending, infra investment",
+   "hook": "ADB raises India's growth forecast to 7.1% on household spending, infra investment",
+   "points": [
+    "India’s real GDP grew 7.9% in the July-September quarter of FY 2026-27, taking growth in the first half of the financial year to 7.9%"
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/adb-raises-indias-growth-forecast-to-71-on-household-spending-infra-investment/article71794284.ece",
+   "score": 11.82,
+   "trending": false
+  },
+  {
+   "title": "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
+   "hook": "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
+   "points": [
+    "Wholesale price inflation in India is projected to ease slightly to 12.09 percent in November."
+   ],
+   "why": "",
+   "category": "Inflation",
+   "region": "india",
+   "sources": [
+    "Economic Times"
+   ],
+   "link": "https://economictimes.indiatimes.com/news/economy/indicators/wholesale-inflation-likely-to-remain-in-double-digits-in-fy27-despite-nov-moderation-report/articleshow/136580635.cms",
+   "score": 10.93,
+   "trending": false
+  },
+  {
+   "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+   "hook": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+   "points": [
+    "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job…"
+   ],
+   "why": "",
+   "category": "Investment",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+   "score": 10.4,
+   "trending": false
+  }
+ ]
+}

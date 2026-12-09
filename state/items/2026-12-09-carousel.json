@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-09T13:34:11.320629+00:00",
+ "folder": "queue/2026-12-09-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "058d581ccb15",
+  "daad7cc57ad2",
+  "c026771780cd"
+ ],
+ "titles": [
+  "ADB raises India's growth forecast to 7.1% on household spending, infra investment",
+  "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
+  "One job for every £13m: analysis raises questions over local benefits of datacentre investment"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "adb",
+    "forecast",
+    "growth",
+    "household",
+    "infra",
+    "investment",
+    "raises",
+    "spending"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "despite",
+    "digits",
+    "double",
+    "fy27",
+    "inflation",
+    "likely",
+    "moderation",
+    "nov",
+    "remain",
+    "report",
+    "wholesale"
+   ]
+  },
+  {
+   "cat": "Investment",
+   "words": [
+    "13m",
+    "analysis",
+    "benefits",
+    "datacentre",
+    "every",
+    "investment",
+    "job",
+    "local",
+    "one",
+    "questions",
+    "raises"
+   ]
+  }
+ ]
+}
