@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "10 December 2026",
+ "caption": "₹21: Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs\n\nThe Daily Brief · 10 December 2026\n\n1. Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs (Reuters)\n2. Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes (BusinessLine)\n3. The closely watched CPI inflation report will be released Thursday. Here's what to expect (CNBC)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs",
+   "hook": "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs",
+   "points": [
+    "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs Reuters Federal Reserve hikes US interest rate and signals…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "Reuters"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+   "score": 22.11,
+   "trending": false
+  },
+  {
+   "title": "Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes",
+   "hook": "Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes",
+   "points": [
+    "Inflation fight earns praise, forecasting draws attention"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/money-and-banking/gov-malhotra-at-two-rbis-policy-pendulum-swings-from-rate-cuts-to-hikes/article71800492.ece",
+   "score": 15.29,
+   "trending": false
+  },
+  {
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "hook": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "points": [
+    "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
+   ],
+   "why": "",
+   "category": "Inflation",
+   "region": "world",
+   "sources": [
+    "CNBC"
+   ],
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "score": 13.18,
+   "trending": false
+  }
+ ]
+}

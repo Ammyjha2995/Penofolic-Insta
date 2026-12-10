@@ -1,0 +1,64 @@
+{
+ "at": "2026-12-10T15:57:40.325538+00:00",
+ "folder": "queue/2026-12-10-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "c4540b6022ac",
+  "9c4dae2aa0ed",
+  "b0988ae99594"
+ ],
+ "titles": [
+  "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs",
+  "Gov Malhotra at two: RBI’s policy pendulum swings from rate cuts to hikes",
+  "The closely watched CPI inflation report will be released Thursday. Here's what to expect"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "biggest",
+    "decline",
+    "fed",
+    "gold",
+    "intraday",
+    "outlook",
+    "track",
+    "two",
+    "weeks",
+    "weighs"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "cuts",
+    "gov",
+    "hikes",
+    "malhotra",
+    "pendulum",
+    "policy",
+    "rate",
+    "rbi",
+    "swings",
+    "two"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "closely",
+    "cpi",
+    "expect",
+    "here",
+    "inflation",
+    "released",
+    "report",
+    "thursday",
+    "watched",
+    "what",
+    "will"
+   ]
+  }
+ ]
+}
