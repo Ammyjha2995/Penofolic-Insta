@@ -1,0 +1,28 @@
+{
+ "at": "2026-12-10T04:31:12.940140+00:00",
+ "folder": "queue/2026-12-10-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "fd7b4012eb37"
+ ],
+ "titles": [
+  "Banks are raising deposit rates. Can you still beat inflation?"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "banks",
+    "beat",
+    "can",
+    "deposit",
+    "inflation",
+    "raising",
+    "rates",
+    "still",
+    "you"
+   ]
+  }
+ ]
+}
