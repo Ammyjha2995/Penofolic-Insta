@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-11T17:04:51.280002+00:00",
+ "folder": "queue/2026-12-11-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "0f55173173fd",
+  "b9773f709766",
+  "b757531018a6",
+  "dfb1dee08513"
+ ],
+ "titles": [
+  "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI",
+  "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
+  "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "500",
+    "broadcom",
+    "cpi",
+    "helps",
+    "nasdaq",
+    "rally",
+    "recover",
+    "stocks"
+   ]
+  },
+  {
+   "cat": "Markets",
+   "words": [
+    "ease",
+    "exports",
+    "fears",
+    "gulf",
+    "oil",
+    "prices",
+    "recovering",
+    "slide",
+    "supply"
+   ]
+  },
+  {
+   "cat": "Markets",
+   "words": [
+    "august",
+    "drop",
+    "escalation",
+    "falls",
+    "hopes",
+    "iran",
+    "level",
+    "lowest",
+    "oil",
+    "peace",
+    "price",
+    "prices",
+    "since",
+    "war"
+   ]
+  }
+ ]
+}

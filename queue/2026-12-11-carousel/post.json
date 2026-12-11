@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "11 December 2026",
+ "caption": "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI\n\nThe Daily Brief · 11 December 2026\n\n1. S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI (FXEmpire)\n2. Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears (Crude Oil Prices Today | OilPrice.com)\n3. Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (BBC Business, The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #Inflation #CPI #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI",
+   "hook": "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI",
+   "points": [
+    "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI FXEmpire Dow drops 1,500 points for worst day since early November as Nvidia nears…"
+   ],
+   "why": "",
+   "category": "Inflation",
+   "region": "india",
+   "sources": [
+    "FXEmpire"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkZPVVZSa3ZTQ011azNqM3RSV2ZWLXpKRWU5cHBZQ0JQMF9fN01IOVZzeWdGaFBnYXNuTmFIOUJ2STJZdy1jTFl5NmhDVWJXRDA0MDFzQllOY1A1ajZUemxJbVQ5NXgzaEhqa1pXZHVjSnNzdksyYnpqM3ZaLWR1clJ5NHh6V0syVDBNLWl5dXc5MmRzb2tQUlZwWXRZdmtOeU05eWJQcFNrTFNyMkQ3Xy1wY0xKWXpLSkJnOHQ1d1JKSVk?oc=5",
+   "score": 15.63,
+   "trending": false
+  },
+  {
+   "title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
+   "hook": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
+   "points": [
+    "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears Crude Oil Prices Today | OilPrice.com Oil falls more than 5% as political shifts in…"
+   ],
+   "why": "",
+   "category": "Markets",
+   "region": "india",
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxhNS1VWi1ibHBBNlFaVnp6aU1uZ1dsUmU2VkdjRG9BU0c1MmQ3X2JQUHI5SVVjM1BSamhIX1d2aktzbzBBaGpUSXJaNVNBVDc0alVGTGZTT0w3dTNMOVVUYUFuMjFTanpFSUpsdEVSNllsQjBVdTc2UFozSU9yeWN2Mk42ekM2OTl2RTlBMEk0STRlMFFGV2RxRWl2dFNfdXZ0elBOOTdOX2tySVHSAbMBQVVfeXFMTTl5WXFRd2o1ZWZiekxSYWk3bE96YzkxVVNxdTAyOFg0TDdSbFRlcmU3T2E5cFJCVDNVRzhOR1dvMHpOczJLcGxGcDNGbl9QbzdoVFR5Tm9zaXdsMmFRWE90NGpNMTlJLVZCZHFycERhN0Z4MWF3LUN3RkVpbGFDdm0tUFo3OXlQanlKaXN1dDZaRFNqWTkzODJLX2ZCVVlDaTFlU3BsZ3hDZks0QmlDdGhNUVk?oc=5",
+   "score": 13.39,
+   "trending": false
+  },
+  {
+   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "hook": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "points": [
+    "Global stock markets fall over fears US will continue to raise interest rates Business live – latest updates Oil prices fell to their lowest level…"
+   ],
+   "why": "",
+   "category": "Markets",
+   "region": "world",
+   "sources": [
+    "BBC Business",
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "score": 10.69,
+   "trending": false
+  }
+ ]
+}
