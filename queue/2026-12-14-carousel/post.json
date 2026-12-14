@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "14 December 2026",
+ "caption": "7%: India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What…\n\nThe Daily Brief · 14 December 2026\n\n1. India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What… (Mint)\n2. Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal (BusinessLine)\n3. Bank of England expected to raise interest rates for second month in row (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #GDP #EconomicGrowth #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What report says",
+   "hook": "India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What…",
+   "points": [
+    "Fitch forecasts India’s growth will slow to 7% in 2027 and 6.7% in 2028, while inflation and interest rates rise."
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "india",
+   "sources": [
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/indias-gdp-growth-to-slow-to-7-in-2027-flags-risks-from-ai-automation-higher-costs-fitch-hereswhat-report-sa-11797241689502.html",
+   "score": 19.15,
+   "trending": false
+  },
+  {
+   "title": "Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal",
+   "hook": "Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal",
+   "points": [
+    "CEPA to be signed and implemented in first half of 2027; tariff cuts expected to boost Indian exports across labour-intensive, MSME sectors"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/modi-carney-hail-historic-free-trade-pact-set-c70-billion-trade-goal/article71810051.ece",
+   "score": 17.48,
+   "trending": true
+  },
+  {
+   "title": "Bank of England expected to raise interest rates for second month in row",
+   "hook": "Bank of England expected to raise interest rates for second month in row",
+   "points": [
+    "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+   "score": 15.71,
+   "trending": false
+  }
+ ]
+}

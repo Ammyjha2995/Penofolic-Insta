@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-14T16:19:09.935254+00:00",
+ "folder": "queue/2026-12-14-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "d80b43700ddf",
+  "3f36c2382c09",
+  "918f55e24292"
+ ],
+ "titles": [
+  "India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What report says",
+  "Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal",
+  "Bank of England expected to raise interest rates for second month in row"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "2027",
+    "automation",
+    "costs",
+    "fitch",
+    "gdp",
+    "growth",
+    "pose",
+    "report",
+    "rising",
+    "risks",
+    "slow",
+    "warns",
+    "what"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "billion",
+    "carney",
+    "free",
+    "goal",
+    "hail",
+    "historic",
+    "modi",
+    "pact",
+    "set",
+    "trade"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "bank",
+    "england",
+    "expected",
+    "interest",
+    "month",
+    "raise",
+    "rates",
+    "row",
+    "second"
+   ]
+  }
+ ]
+}
