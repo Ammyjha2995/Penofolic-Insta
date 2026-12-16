@@ -1,0 +1,31 @@
+{
+ "at": "2026-12-16T21:55:41.617736+00:00",
+ "folder": "queue/2026-12-17-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "187ee7e2ad5a"
+ ],
+ "titles": [
+  "India’s current account deficit may hit 1.7% of GDP in FY27; lower oil prices offer relief"
+ ],
+ "topics": [
+  {
+   "cat": "Trade",
+   "words": [
+    "account",
+    "current",
+    "deficit",
+    "fy27",
+    "gdp",
+    "hit",
+    "lower",
+    "may",
+    "offer",
+    "oil",
+    "prices",
+    "relief"
+   ]
+  }
+ ]
+}
