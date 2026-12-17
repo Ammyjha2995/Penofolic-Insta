@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-17T07:43:35.160578+00:00",
+ "folder": "queue/2026-12-17-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "ba62f9ca6d35",
+  "938fb432954f",
+  "06f88e9333ab"
+ ],
+ "titles": [
+  "Senior citizen FD rates in December 2026: Which bank offers highest returns after rate hikes?",
+  "India seals 3 trade deals in 6 days, links 30 nations accounting for 50% of global GDP: Piyush Goyal",
+  "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2026",
+    "bank",
+    "citizen",
+    "december",
+    "highest",
+    "hikes",
+    "offers",
+    "rate",
+    "rates",
+    "returns",
+    "senior",
+    "which"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "50%",
+    "accounting",
+    "days",
+    "deals",
+    "gdp",
+    "global",
+    "goyal",
+    "links",
+    "nations",
+    "piyush",
+    "seals",
+    "trade"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "banks",
+    "central",
+    "end",
+    "europe",
+    "fed",
+    "follow",
+    "hikes",
+    "major",
+    "poised",
+    "rate",
+    "year"
+   ]
+  }
+ ]
+}
