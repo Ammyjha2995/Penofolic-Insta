@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-17T18:37:33.433101+00:00",
+ "folder": "queue/2026-12-18-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "dc27f381aa5b"
+ ],
+ "titles": [
+  "Dollar scales new highs on hawkish Fed projections, fresh US data"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "data",
+    "dollar",
+    "fed",
+    "fresh",
+    "hawkish",
+    "highs",
+    "projections",
+    "scales"
+   ]
+  }
+ ]
+}
