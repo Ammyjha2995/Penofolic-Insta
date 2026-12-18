@@ -1,0 +1,64 @@
+{
+ "at": "2026-12-18T07:07:21.852637+00:00",
+ "folder": "queue/2026-12-18-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "2b2a34fdb789",
+  "5c37b46db2a8",
+  "b10dec9354ac",
+  "fda4a4703103"
+ ],
+ "titles": [
+  "Bank of Japan raises rate by 25 bps to 1.50%, as expected",
+  "India-EU FTA to support investment, expansion plans in country: IKEA",
+  "BOJ raises rates to 30-year high, third hike this year: Why Japan is struggling to control inflation"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "50%",
+    "bank",
+    "bps",
+    "expected",
+    "japan",
+    "raises",
+    "rate"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "country",
+    "expansion",
+    "fta",
+    "ikea",
+    "investment",
+    "plans",
+    "support"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "boj",
+    "control",
+    "core",
+    "fresh",
+    "high",
+    "highest",
+    "hike",
+    "inflation",
+    "japan",
+    "raises",
+    "rates",
+    "struggling",
+    "surges",
+    "third",
+    "why",
+    "year"
+   ]
+  }
+ ]
+}

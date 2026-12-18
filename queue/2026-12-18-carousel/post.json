@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "18 December 2026",
+ "caption": "1.5%: Bank of Japan raises rate by 25 bps to 1.50%, as expected\n\nThe Daily Brief · 18 December 2026\n\n1. Bank of Japan raises rate by 25 bps to 1.50%, as expected (FXStreet)\n2. India-EU FTA to support investment, expansion plans in country: IKEA (BusinessLine)\n3. BOJ raises rates to 30-year high, third hike this year: Why Japan is struggling to control inflation (CNBC, Mint)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Bank of Japan raises rate by 25 bps to 1.50%, as expected",
+   "hook": "Bank of Japan raises rate by 25 bps to 1.50%, as expected",
+   "points": [
+    "Bank of Japan raises rate by 25 bps to 1.50%, as expected FXStreet Japan raises rates to fresh 31-year high as core inflation surges to highest in a…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "FXStreet"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazBWVWxXOUFMRVpmbE1aT1ZSbUhEaWZJNVc1ekY1bE5ZRGhneWNhWmtscVhIMjZIM201NXpiSUJUcjctaU15NlFoclNpZ0NlcHU4QzYyRHFERk1nVFZhM01CaUotcWRQdXMxN3JxN0wwR1pHeXA3VzJrZmRTRzFWQk1aOGFzTjVTbVlhMm1ZSFhmd1FTMDhJUkN6c1U1dUJ5N1RQTUk0SXhtTGVwNlVlR2V4YVNpbVoyNm5GWFIzMlVNNUtO?oc=5",
+   "score": 20.95,
+   "trending": false
+  },
+  {
+   "title": "India-EU FTA to support investment, expansion plans in country: IKEA",
+   "hook": "India-EU FTA to support investment, expansion plans in country: IKEA",
+   "points": [
+    "IKEA India CEO Patrik Antoni said the landmark India-EU FTA will boost growth, investment, and access to more consumers by reducing trade barriers"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/india-eu-fta-to-support-investment-expansion-plans-in-country-ikea/article71825929.ece",
+   "score": 12.19,
+   "trending": false
+  },
+  {
+   "title": "BOJ raises rates to 30-year high, third hike this year: Why Japan is struggling to control inflation",
+   "hook": "BOJ raises rates to 30-year high, third hike this year: Why Japan is struggling to control inflation",
+   "points": [
+    "The Bank of Japan raised its benchmark rate by 25 basis points to 1.5%, the highest in three decades, citing persistent inflation and a weak yen."
+   ],
+   "why": "",
+   "category": "Inflation",
+   "region": "world",
+   "sources": [
+    "CNBC",
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/boj-raises-rates-to-30-year-high-third-hike-this-year-why-japan-is-struggling-to-control-inflation-11797565505221.html",
+   "score": 15.81,
+   "trending": false
+  }
+ ]
+}
