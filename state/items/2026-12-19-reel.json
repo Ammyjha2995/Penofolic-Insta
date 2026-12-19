@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-19T17:50:34.623118+00:00",
+ "folder": "queue/2026-12-19-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "1b906e2ff546"
+ ],
+ "titles": [
+  "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "budget",
+    "hold",
+    "likely",
+    "neutral",
+    "rates",
+    "rbi",
+    "research",
+    "sbi",
+    "shift",
+    "stance",
+    "steady",
+    "union",
+    "until"
+   ]
+  }
+ ]
+}
