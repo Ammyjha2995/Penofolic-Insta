@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-19T06:53:49.195618+00:00",
+ "folder": "queue/2026-12-19-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "a4b4fcad15f1",
+  "4b67cf6f31c0",
+  "2acb04bf9b13"
+ ],
+ "titles": [
+  "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
+  "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
+  "Japan lifts interest rate again, ending the year with most hikes since 1989"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "bps",
+    "deeper",
+    "flag",
+    "hike",
+    "inflation",
+    "minutes",
+    "only",
+    "problem",
+    "rate",
+    "rbi",
+    "wasn",
+    "worry"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "bill",
+    "commission",
+    "eighth",
+    "gdp",
+    "may",
+    "morgan",
+    "pay",
+    "pension",
+    "raise",
+    "salary",
+    "stanley"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "1989",
+    "again",
+    "ending",
+    "hikes",
+    "interest",
+    "japan",
+    "lifts",
+    "most",
+    "rate",
+    "since",
+    "year"
+   ]
+  }
+ ]
+}
