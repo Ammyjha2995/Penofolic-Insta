@@ -1,0 +1,34 @@
+{
+ "type": "reel",
+ "date": "20 December 2026",
+ "caption": "GST-driven auto demand losing steam, MPC member flags slowdown\n\n• Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February\n\nSource: BusinessLine · 20 December 2026\nFollow for daily economics, explained. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "slides": [
+  "cover.jpg"
+ ],
+ "scenes": [
+  [
+   "hook",
+   4.5
+  ],
+  [
+   "what",
+   35.5
+  ],
+  [
+   "outro",
+   5.0
+  ]
+ ],
+ "stories": [
+  {
+   "hook": "GST-driven auto demand losing steam, MPC member flags slowdown",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/gst-driven-auto-demand-losing-steam-mpc-member-flags-slowdown/article71837875.ece",
+   "title": "GST-driven auto demand losing steam, MPC member flags slowdown"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "at": "2026-12-20T17:55:59.403848+00:00",
+ "folder": "queue/2026-12-20-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "9e14045fa374"
+ ],
+ "titles": [
+  "GST-driven auto demand losing steam, MPC member flags slowdown"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "auto",
+    "demand",
+    "driven",
+    "flags",
+    "gst",
+    "losing",
+    "member",
+    "mpc",
+    "slowdown",
+    "steam"
+   ]
+  }
+ ]
+}
