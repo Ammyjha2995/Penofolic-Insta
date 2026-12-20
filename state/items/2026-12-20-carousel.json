@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-20T07:01:10.780567+00:00",
+ "folder": "queue/2026-12-20-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "0808c8ad5ae3",
+  "2fab9913e8f3",
+  "ece422084b32"
+ ],
+ "titles": [
+  "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+  "Budget 2027: Jobs, higher minimum wages should top priorities, says Mohandas Pai",
+  "The food banks relieving Christmas anxiety"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "bank",
+    "could",
+    "energy",
+    "falling",
+    "hikes",
+    "icici",
+    "limit",
+    "prices",
+    "rate",
+    "rbi",
+    "report"
+   ]
+  },
+  {
+   "cat": "Jobs",
+   "words": [
+    "2027",
+    "budget",
+    "higher",
+    "jobs",
+    "minimum",
+    "mohandas",
+    "pai",
+    "priorities",
+    "should",
+    "top",
+    "wages"
+   ]
+  },
+  {
+   "cat": "Banking",
+   "words": [
+    "anxiety",
+    "banks",
+    "christmas",
+    "food",
+    "relieving"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "20 December 2026",
+ "caption": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says\n\nThe Daily Brief · 20 December 2026\n\n1. Falling energy prices could limit RBI rate hikes, ICICI Bank report says (BusinessLine)\n2. Budget 2027: Jobs, higher minimum wages should top priorities, says Mohandas Pai (BusinessLine)\n3. The food banks relieving Christmas anxiety (BBC Business)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+   "hook": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+   "points": [
+    "The bank expects two additional 25-basis-point increases, while identifying global energy prices and monetary policy shifts as key variables"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece",
+   "score": 15.94,
+   "trending": false
+  },
+  {
+   "title": "Budget 2027: Jobs, higher minimum wages should top priorities, says Mohandas Pai",
+   "hook": "Budget 2027: Jobs, higher minimum wages should top priorities, says Mohandas Pai",
+   "points": [
+    "Pai highlighted workforce expansion, regional employment disparities and the need to improve business conditions while addressing outstanding tax…"
+   ],
+   "why": "",
+   "category": "Jobs",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/budget-2027-jobs-higher-minimum-wages-should-top-priorities-says-mohandas-pai/article71834776.ece",
+   "score": 14.99,
+   "trending": false
+  },
+  {
+   "title": "The food banks relieving Christmas anxiety",
+   "hook": "The food banks relieving Christmas anxiety",
+   "points": [
+    "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\"."
+   ],
+   "why": "",
+   "category": "Banking",
+   "region": "world",
+   "sources": [
+    "BBC Business"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "score": 4.38,
+   "trending": false
+  }
+ ]
+}
