@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-21T21:50:00.743225+00:00",
+ "folder": "queue/2026-12-22-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "8a263c1971e1"
+ ],
+ "titles": [
+  "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "ahead",
+    "bankers",
+    "bulk",
+    "deposit",
+    "discusses",
+    "heavy",
+    "liquidity",
+    "maturities",
+    "rbi",
+    "say",
+    "strain"
+   ]
+  }
+ ]
+}
