@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "21 December 2026",
+ "caption": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026\n\nThe Daily Brief · 21 December 2026\n\n1. RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026 (RBI)\n2. Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026 (RBI)\n3. Japan out, New Zealand in: how the best-value holiday spots are changing for Australians (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "hook": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "points": [
+    "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21,…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "RBI"
+   ],
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+   "score": 17.5,
+   "trending": true
+  },
+  {
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "hook": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "points": [
+    "[Under Section 45ZL of the Reserve Bank of India Act, 1934] The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "RBI"
+   ],
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "score": 15.0,
+   "trending": true
+  },
+  {
+   "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+   "hook": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+   "points": [
+    "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift Get our breaking…"
+   ],
+   "why": "",
+   "category": "Inflation",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
+   "score": 5.71,
+   "trending": false
+  }
+ ]
+}
