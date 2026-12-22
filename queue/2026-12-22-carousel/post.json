@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "22 December 2026",
+ "caption": "4.5%: India’s core infrastructure sector growth rises 4.5% in November\n\nThe Daily Brief · 22 December 2026\n\n1. India’s core infrastructure sector growth rises 4.5% in November (BusinessLine, Moneycontrol.com)\n2. Saudi Arabia Pumps More Crude Than in January but Exports Less (Crude Oil Prices Today | OilPrice.com)\n3. UK living standards stagnated in last quarter as growth downgraded – business live (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #GDP #EconomicGrowth #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "India’s core infrastructure sector growth rises 4.5% in November",
+   "hook": "India’s core infrastructure sector growth rises 4.5% in November",
+   "points": [
+    "The slowdown was primarily driven by contractions in fertilizer, cement, and natural gas production"
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "india",
+   "sources": [
+    "BusinessLine",
+    "Moneycontrol.com"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/core-infrastructure-sectors-growth-up-45-in-nov/article71841237.ece",
+   "score": 12.79,
+   "trending": false
+  },
+  {
+   "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+   "hook": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+   "points": [
+    "Saudi Arabia Pumps More Crude Than in January but Exports Less Crude Oil Prices Today | OilPrice.com Oil prices inch down as rising supply in Middle…"
+   ],
+   "why": "",
+   "category": "Markets",
+   "region": "india",
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1BZd2MycG13bHJlaW56OTd5NDRZRXpOTURqQUdwT0lQeHJRQlRxOHlwMm5QbTJRMjV3NzZpT25aZVVobzd5Q0REelUwTXZOdTNnOExadTBaQzBuVlozbVJxSThpN3FXMG4zY0ljTXo1WUFPNnJqMkd0UFREc0Q5clBIdWNJYXh2S3BmRmRSbVdUdTd3blU4cFI1bVJtUkgxcEk2Ym41dTfSAa4BQVVfeXFMUFZUQjB0Q3E5Y2I1TEV5SlhfallqVnM2M1VFb2hkcWxsRDYyY2RfeFpFZEhjSEl2VzVIRXkzVkFkeWdVd0cxZTBWWjVtRXFJMTUxbUoyUFVPVl90MGlUY2F3THdTdW5hMURHTjR1NlE1ZC1ibkgydzJDbkxVTzhBN2ZuOVRZSnFKcF94eGp4Rmh6R0E0ODBBekdUNmozNnVQemNJSlB1VDhTVGJZTkx3?oc=5",
+   "score": 11.87,
+   "trending": false
+  },
+  {
+   "title": "UK living standards stagnated in last quarter as growth downgraded – business live",
+   "hook": "UK living standards stagnated in last quarter as growth downgraded – business live",
+   "points": [
+    "Real household disposable income per head growth was flat in July-September 2026, new data shows UK borrowed less than expected last month as debt…"
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "score": 16.9,
+   "trending": false
+  }
+ ]
+}

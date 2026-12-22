@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-22T07:54:46.773541+00:00",
+ "folder": "queue/2026-12-22-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "1a22cd7f4fc0",
+  "f40767745e60",
+  "3ea249f0e272",
+  "36a752bd4038"
+ ],
+ "titles": [
+  "India’s core infrastructure sector growth rises 4.5% in November",
+  "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+  "UK living standards stagnated in last quarter as growth downgraded – business live"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "core",
+    "falls",
+    "growth",
+    "infrastructure",
+    "low",
+    "month",
+    "november",
+    "rises",
+    "sector",
+    "six"
+   ]
+  },
+  {
+   "cat": "Markets",
+   "words": [
+    "arabia",
+    "but",
+    "crude",
+    "exports",
+    "january",
+    "less",
+    "more",
+    "pumps",
+    "saudi",
+    "than"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "business",
+    "downgraded",
+    "growth",
+    "last",
+    "live",
+    "living",
+    "quarter",
+    "stagnated",
+    "standards"
+   ]
+  }
+ ]
+}
