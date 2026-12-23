@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "23 December 2026",
+ "caption": "$3,600: Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms\n\nThe Daily Brief · 23 December 2026\n\n1. Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms (FXStreet)\n2. PLI schemes generate ₹15.89 lakh crore in exports, create 15.11 lakh jobs (BusinessLine)\n3. China’s bond yields dive to 1.5%: What it reveals about Japan-style stagnation and its disconnect from… (CNBC, Mint)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #Rupee #Markets #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms",
+   "hook": "Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms",
+   "points": [
+    "Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms FXStreet Gold and silver prices decline for third straight session…"
+   ],
+   "why": "",
+   "category": "Markets",
+   "region": "india",
+   "sources": [
+    "FXStreet"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORThkRklxSW5RZ3FrTDZFZnNXZkNPajRBdFU4VU1vbXRMTWsyMV92am9SVmNULTVSUFFBUWY2MmRNdEpVRlNOYVhPcjBWbFVoNjgtNnU5MzNmbWNDeEFtcHpsZmprd1U1YlRvOE5Zb2c4Uk1zVFFqbi01QXRxQUs4UXJKYjlHMThNN0NYb3VVS2MxRHhCbFA3YWlCOXNzODduaG1xVVNRQ2ppV1BnNHFzSw?oc=5",
+   "score": 19.62,
+   "trending": false
+  },
+  {
+   "title": "PLI schemes generate ₹15.89 lakh crore in exports, create 15.11 lakh jobs",
+   "hook": "PLI schemes generate ₹15.89 lakh crore in exports, create 15.11 lakh jobs",
+   "points": [
+    "The government’s manufacturing push is gaining momentum, with industrial parks, investment incentives and startup funding expanding the country’s…"
+   ],
+   "why": "",
+   "category": "Infrastructure",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/pli-schemes-generate-1589-lakh-crore-in-exports-create-1511-lakh-jobs/article71844522.ece",
+   "score": 19.59,
+   "trending": false
+  },
+  {
+   "title": "China’s bond yields dive to 1.5%: What it reveals about Japan-style stagnation and its disconnect from global markets",
+   "hook": "China’s bond yields dive to 1.5%: What it reveals about Japan-style stagnation and its disconnect from…",
+   "points": [
+    "China’s 10-year government bond yield has fallen to record lows, reflecting weak domestic demand, subdued growth expectations and persistent…"
+   ],
+   "why": "",
+   "category": "Markets",
+   "region": "world",
+   "sources": [
+    "CNBC",
+    "Mint"
+   ],
+   "link": "https://www.livemint.com/economy/chinas-bond-yields-dive-to-1-5-what-it-reveals-about-japan-style-stagnation-and-its-disconnect-from-global-markets-11797998161589.html",
+   "score": 10.3,
+   "trending": false
+  }
+ ]
+}
