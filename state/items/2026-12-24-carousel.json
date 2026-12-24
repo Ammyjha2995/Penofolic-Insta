@@ -1,0 +1,62 @@
+{
+ "at": "2026-12-24T07:50:15.854035+00:00",
+ "folder": "queue/2026-12-24-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "44757e41c470",
+  "b34d2b8fdeb8",
+  "e4aa0a3b49d4"
+ ],
+ "titles": [
+  "Gold Forecast: Downside Favored as GDP Supports Hawkish Fed",
+  "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+  "UK faces biggest drop in real wages since Liz Truss premiership, economists warn"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "downside",
+    "favored",
+    "fed",
+    "forecast",
+    "gdp",
+    "gold",
+    "hawkish",
+    "supports"
+   ]
+  },
+  {
+   "cat": "Inflation",
+   "words": [
+    "but",
+    "elevated",
+    "gasoline",
+    "inflation",
+    "monthly",
+    "pce",
+    "pressures",
+    "price",
+    "remain",
+    "tempers"
+   ]
+  },
+  {
+   "cat": "Jobs",
+   "words": [
+    "biggest",
+    "drop",
+    "economists",
+    "faces",
+    "liz",
+    "premiership",
+    "real",
+    "since",
+    "truss",
+    "wages",
+    "warn"
+   ]
+  }
+ ]
+}
