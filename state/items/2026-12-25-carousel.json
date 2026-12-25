@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-25T08:01:43.348304+00:00",
+ "folder": "queue/2026-12-25-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "95abfdc355b0",
+  "565ffbd97708",
+  "f65bb53dd81c"
+ ],
+ "titles": [
+  "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
+  "India’s EU trade deal risks undoing its ₹4,150-crore EV manufacturing pitch",
+  "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened"
+ ],
+ "topics": [
+  {
+   "cat": "Trade",
+   "words": [
+    "advantage",
+    "agreement",
+    "certainty",
+    "exports",
+    "greater",
+    "interim",
+    "provide",
+    "rbi",
+    "some",
+    "study",
+    "tariff",
+    "trade",
+    "will"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "150",
+    "deal",
+    "manufacturing",
+    "pitch",
+    "risks",
+    "trade",
+    "undoing"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "closing",
+    "happened",
+    "high",
+    "hits",
+    "lifts",
+    "london",
+    "market",
+    "rally",
+    "santa",
+    "stock",
+    "street",
+    "two",
+    "wall",
+    "week"
+   ]
+  }
+ ]
+}

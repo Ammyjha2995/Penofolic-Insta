@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "25 December 2026",
+ "caption": "17%: India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff…\n\nThe Daily Brief · 25 December 2026\n\n1. India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff… (BusinessLine)\n2. India’s EU trade deal risks undoing its ₹4,150-crore EV manufacturing pitch (BusinessLine)\n3. Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #Trade #Exports #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
+   "hook": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff…",
+   "points": [
+    "They noted that the agreement has placed India at a relative advantage in terms of the 17 per cent headline tariff rate vis-à-vis competing…"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
+   "score": 15.23,
+   "trending": false
+  },
+  {
+   "title": "India’s EU trade deal risks undoing its ₹4,150-crore EV manufacturing pitch",
+   "hook": "India’s EU trade deal risks undoing its ₹4,150-crore EV manufacturing pitch",
+   "points": [
+    "India’s automotive PLI scheme has attracted ₹52,806 crore in investments, while its electric car manufacturing scheme has received no applications."
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/indias-eu-trade-deal-risks-undoing-its-4150-crore-ev-manufacturing-pitch/article71850348.ece",
+   "score": 14.76,
+   "trending": false
+  },
+  {
+   "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
+   "hook": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
+   "points": [
+    "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen?"
+   ],
+   "why": "",
+   "category": "Growth",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+   "score": 9.31,
+   "trending": false
+  }
+ ]
+}
