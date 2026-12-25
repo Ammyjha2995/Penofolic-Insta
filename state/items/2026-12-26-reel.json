@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-25T19:27:30.912647+00:00",
+ "folder": "queue/2026-12-26-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "557927e3f684"
+ ],
+ "titles": [
+  "Banks face margin squeeze as cheap deposit era ends"
+ ],
+ "topics": [
+  {
+   "cat": "Banking",
+   "words": [
+    "banks",
+    "cheap",
+    "deposit",
+    "ends",
+    "era",
+    "face",
+    "margin",
+    "squeeze"
+   ]
+  }
+ ]
+}
