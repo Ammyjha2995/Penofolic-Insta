@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-26T07:46:04.697415+00:00",
+ "folder": "queue/2026-12-26-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "7f5ec99e7299",
+  "8a7a0baf7a37",
+  "1743dad61454"
+ ],
+ "titles": [
+  "Gold (XAU/USD) Price Forecast: Bearish Trend Faces Key Resistance Test",
+  "India's forex reserves rise to $700.87 billion in week ended December 18: RBI",
+  "China warns of global economic chaos over US chip law"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "bearish",
+    "faces",
+    "forecast",
+    "gold",
+    "key",
+    "price",
+    "resistance",
+    "test",
+    "trend",
+    "usd",
+    "xau"
+   ]
+  },
+  {
+   "cat": "Markets",
+   "words": [
+    "700",
+    "billion",
+    "december",
+    "ended",
+    "forex",
+    "rbi",
+    "reserves",
+    "rise",
+    "week"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "chaos",
+    "china",
+    "chip",
+    "economic",
+    "global",
+    "law",
+    "warns"
+   ]
+  }
+ ]
+}
