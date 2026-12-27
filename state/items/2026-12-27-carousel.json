@@ -1,0 +1,59 @@
+{
+ "at": "2026-12-27T07:43:13.973873+00:00",
+ "folder": "queue/2026-12-27-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "60d3bb9f0bf5",
+  "fa122af576ca",
+  "e91ae92d3fbf"
+ ],
+ "titles": [
+  "Bank Deposits Fall Rs 2.9 Lakh Crore in a Fortnight, Credit-Deposit Ratio Hits Record High",
+  "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings",
+  "From AI crash to El Niño: five threats to the global economy in 2027"
+ ],
+ "topics": [
+  {
+   "cat": "Banking",
+   "words": [
+    "bank",
+    "credit",
+    "deposit",
+    "deposits",
+    "fall",
+    "fortnight",
+    "high",
+    "hits",
+    "ratio",
+    "record"
+   ]
+  },
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2027",
+    "budget",
+    "parents",
+    "ppf",
+    "samriddhi",
+    "savings",
+    "small",
+    "sukanya",
+    "want",
+    "what"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "2027",
+    "crash",
+    "economy",
+    "five",
+    "global",
+    "threats"
+   ]
+  }
+ ]
+}
