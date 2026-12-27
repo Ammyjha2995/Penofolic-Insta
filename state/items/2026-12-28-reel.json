@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-27T18:36:04.089743+00:00",
+ "folder": "queue/2026-12-28-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "ab717f1bed4a"
+ ],
+ "titles": [
+  "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract"
+ ],
+ "topics": [
+  {
+   "cat": "Markets",
+   "words": [
+    "bank",
+    "bulletin",
+    "extract",
+    "reserve",
+    "statistical",
+    "supplement",
+    "weekly"
+   ]
+  }
+ ]
+}
