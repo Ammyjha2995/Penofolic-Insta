@@ -1,0 +1,56 @@
+{
+ "at": "2026-12-28T08:47:26.472972+00:00",
+ "folder": "queue/2026-12-28-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "5353948e4a10",
+  "5353948e4a10",
+  "5353948e4a10",
+  "5353948e4a10",
+  "f3ff62ef5c3b",
+  "4d81669a2c22"
+ ],
+ "titles": [
+  "Money Market Operations as on December 27, 2026",
+  "India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027",
+  "Japan’s megabanks are betting billions on India’s credit boom"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2026",
+    "december",
+    "market",
+    "money",
+    "operations"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "2027",
+    "access",
+    "eyes",
+    "loom",
+    "market",
+    "pacts",
+    "preferential",
+    "trade",
+    "trillion"
+   ]
+  },
+  {
+   "cat": "Banking",
+   "words": [
+    "betting",
+    "billions",
+    "boom",
+    "credit",
+    "japan",
+    "megabanks"
+   ]
+  }
+ ]
+}

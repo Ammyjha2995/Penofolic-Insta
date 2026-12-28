@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "28 December 2026",
+ "caption": "Money Market Operations as on December 27, 2026\n\nThe Daily Brief · 28 December 2026\n\n1. Money Market Operations as on December 27, 2026 (RBI)\n2. India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027 (BusinessLine)\n3. Japan’s megabanks are betting billions on India’s credit boom (CNBC)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Money Market Operations as on December 27, 2026",
+   "hook": "Money Market Operations as on December 27, 2026",
+   "points": [
+    "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A."
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "RBI"
+   ],
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+   "score": 14.5,
+   "trending": true
+  },
+  {
+   "title": "India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027",
+   "hook": "India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027",
+   "points": [
+    "Amid two wars disrupting trade, tariff uncertainty, and rising US–China tensions, India pursued an active trade agenda in 2026—seeking preferential…"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/india-eyes-85-trillion-preferential-market-access-as-8-9-trade-pacts-loom-in-2027/article71864115.ece",
+   "score": 13.62,
+   "trending": false
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "hook": "Japan’s megabanks are betting billions on India’s credit boom",
+   "points": [
+    "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
+   ],
+   "why": "",
+   "category": "Banking",
+   "region": "world",
+   "sources": [
+    "CNBC"
+   ],
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "score": 7.95,
+   "trending": false
+  }
+ ]
+}
