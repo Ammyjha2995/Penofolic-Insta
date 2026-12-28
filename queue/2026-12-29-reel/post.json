@@ -1,0 +1,43 @@
+{
+ "type": "reel",
+ "date": "29 December 2026",
+ "caption": "7.5%: Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey\n\n• Ficci's survey projects 7.5 per cent economic growth and 5.3 per cent inflation this fiscal year.\n\nContext:\n• Industry and services are forecast to lead growth, while agriculture may expand by 2.5 per cent.\n• Economists expect inflation to rise before easing, with the repo rate reaching 6.25 per cent by March 2027.\n\nSource: BusinessLine, Economic Times · 29 December 2026\nFollow for daily economics, explained. Not investment advice.\n\n#Penofolic #GDP #EconomicGrowth #IndianEconomy #UPSCEconomy",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "slides": [
+  "cover.jpg"
+ ],
+ "scenes": [
+  [
+   "hook",
+   4.5
+  ],
+  [
+   "what",
+   14.93
+  ],
+  [
+   "context",
+   10.53
+  ],
+  [
+   "ring",
+   10.03
+  ],
+  [
+   "outro",
+   5.0
+  ]
+ ],
+ "stories": [
+  {
+   "hook": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
+   "sources": [
+    "BusinessLine",
+    "Economic Times"
+   ],
+   "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms",
+   "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey"
+  }
+ ]
+}

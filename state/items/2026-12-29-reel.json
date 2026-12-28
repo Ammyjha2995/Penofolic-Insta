@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-28T23:30:43.946732+00:00",
+ "folder": "queue/2026-12-29-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "53bfc641149a",
+  "c1f387ae300d"
+ ],
+ "titles": [
+  "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey"
+ ],
+ "topics": [
+  {
+   "cat": "Growth",
+   "words": [
+    "averaging",
+    "economists",
+    "ficci",
+    "fy27",
+    "gdp",
+    "growth",
+    "inflation",
+    "peg",
+    "see",
+    "seen",
+    "slow",
+    "survey"
+   ]
+  }
+ ]
+}
