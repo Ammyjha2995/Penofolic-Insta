@@ -1,0 +1,34 @@
+{
+ "type": "reel",
+ "date": "30 December 2026",
+ "caption": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook\n\n• As inflation risks stay elevated and growth-inflation dynamics shift, the RBI’s MPC has kept its calibrated tightening stance, lifting the repo rate…\n\nSource: BusinessLine · 30 December 2026\nFollow for daily economics, explained. Not investment advice.\n\n#Penofolic #Inflation #CPI #IndianEconomy #UPSCEconomy",
+ "video": "reel.mp4",
+ "cover": "cover.jpg",
+ "slides": [
+  "cover.jpg"
+ ],
+ "scenes": [
+  [
+   "hook",
+   4.5
+  ],
+  [
+   "what",
+   35.5
+  ],
+  [
+   "outro",
+   5.0
+  ]
+ ],
+ "stories": [
+  {
+   "hook": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/article71867504.ece",
+   "title": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook"
+  }
+ ]
+}

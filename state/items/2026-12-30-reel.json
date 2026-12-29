@@ -1,0 +1,31 @@
+{
+ "at": "2026-12-29T20:57:36.822637+00:00",
+ "folder": "queue/2026-12-30-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "71b92026fb4c"
+ ],
+ "titles": [
+  "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook"
+ ],
+ "topics": [
+  {
+   "cat": "Inflation",
+   "words": [
+    "2027",
+    "asia",
+    "cloud",
+    "food",
+    "inflation",
+    "outlook",
+    "prices",
+    "risks",
+    "sowing",
+    "weak",
+    "west",
+    "winter"
+   ]
+  }
+ ]
+}
