@@ -1,0 +1,33 @@
+{
+ "at": "2026-12-30T20:25:53.965962+00:00",
+ "folder": "queue/2026-12-31-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "0062d026c465"
+ ],
+ "titles": [
+  "Gold loan stress shifts to bigger-ticket borrowers; share of loans above Rs 5 lakh more than doubles: RBI"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "above",
+    "bigger",
+    "borrowers",
+    "doubles",
+    "gold",
+    "loan",
+    "loans",
+    "more",
+    "rbi",
+    "share",
+    "shifts",
+    "stress",
+    "than",
+    "ticket"
+   ]
+  }
+ ]
+}
