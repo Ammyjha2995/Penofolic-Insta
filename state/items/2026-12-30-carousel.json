@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-30T08:30:47.039290+00:00",
+ "folder": "queue/2026-12-30-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "ba81e7949544",
+  "ba81e7949544",
+  "16c73f06fb28",
+  "7534052b0a4e"
+ ],
+ "titles": [
+  "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+  "What if? In an alternate universe, 2026 would have been a disaster",
+  "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott"
+ ],
+ "topics": [
+  {
+   "cat": "Trade",
+   "words": [
+    "2027",
+    "capex",
+    "drive",
+    "economists",
+    "exports",
+    "growth",
+    "momentum",
+    "remain",
+    "resilient",
+    "say"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "2026",
+    "alternate",
+    "been",
+    "disaster",
+    "universe",
+    "what",
+    "would"
+   ]
+  },
+  {
+   "cat": "Growth",
+   "words": [
+    "2026",
+    "2027",
+    "between",
+    "boom",
+    "bust",
+    "choice",
+    "dangerously",
+    "elliott",
+    "larry",
+    "like",
+    "living",
+    "looks",
+    "straight",
+    "year"
+   ]
+  }
+ ]
+}
