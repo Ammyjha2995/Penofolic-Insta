@@ -1,0 +1,63 @@
+{
+ "type": "carousel",
+ "date": "31 December 2026",
+ "caption": "15%: US to impose 15% tariff on imports of refined copper from January 1, 2027\n\nThe Daily Brief · 31 December 2026\n\n1. US to impose 15% tariff on imports of refined copper from January 1, 2027 (Bloomberg.com, Economic Times)\n2. Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk (CNBC)\n3. FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live (The Guardian)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #Trade #Exports #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+   "hook": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+   "points": [
+    "US President Donald Trump has imposed a 15% tariff on refined copper imports from January 1, 2027, which will rise to 30% a year later."
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "Bloomberg.com",
+    "Economic Times"
+   ],
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
+   "score": 12.76,
+   "trending": false
+  },
+  {
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "hook": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "points": [
+    "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk CNBC Gold loan stress builds at NBFCs as larger…"
+   ],
+   "why": "",
+   "category": "Banking",
+   "region": "india",
+   "sources": [
+    "CNBC"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LWGQyRzk0RzZ3VmV6RUxvbHBWQ1hieG9ZZ05kNGFYUnJ5THM4a3gzUktLRXF4N1dDRFlPcEYxa3B6RVBSMDdKUUtna1BEY3RoNnhwUjV2TVpnV0Ezd0lyV01yVGVMRXJFSy1QUmRHcnEtNzdiQkJZ0gF8QVVfeXFMTXU2cXFCdTRvWjdxRVVMdUJGT29YTmtXdWVlcEtCOHJaU2VfWHU1dkk4cV9wR2JzNU91cUNhZml6TU9GbTdxYmtyVUs2MG5TeTFSUlR6MjZBV3ZNSXlCWFZCVTNLUWJiT1VhckdGVFpoVF83cnNJTkVUVmFxYw?oc=5",
+   "score": 12.16,
+   "trending": false
+  },
+  {
+   "title": "FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live",
+   "hook": "FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live",
+   "points": [
+    "London stock market on track for a record-equalling sixth annual gain in a row Copper is now on track for an annual gain of more than 3%, having…"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "world",
+   "sources": [
+    "The Guardian"
+   ],
+   "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+   "score": 9.4,
+   "trending": false
+  }
+ ]
+}

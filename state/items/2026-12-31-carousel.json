@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-31T08:32:10.688826+00:00",
+ "folder": "queue/2026-12-31-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "c17e6b016cfb",
+  "a7f7580ed3ed",
+  "6be8a51b7814",
+  "0f1660d8ecea"
+ ],
+ "titles": [
+  "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+  "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+  "FTSE 100 heads for 10% gain in 2026, as Trump announces copper tariff – business live"
+ ],
+ "topics": [
+  {
+   "cat": "Trade",
+   "words": [
+    "15%",
+    "2027",
+    "copper",
+    "imports",
+    "impose",
+    "jan",
+    "january",
+    "refined",
+    "tariff"
+   ]
+  },
+  {
+   "cat": "Banking",
+   "words": [
+    "2013",
+    "booming",
+    "drop",
+    "gold",
+    "industry",
+    "inside",
+    "loan",
+    "newsletter",
+    "puts",
+    "risk",
+    "since",
+    "worst"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "10%",
+    "100",
+    "2026",
+    "announces",
+    "business",
+    "copper",
+    "ftse",
+    "gain",
+    "heads",
+    "live",
+    "tariff",
+    "trump"
+   ]
+  }
+ ]
+}
