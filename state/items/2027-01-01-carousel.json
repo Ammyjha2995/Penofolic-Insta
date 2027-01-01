@@ -1,0 +1,60 @@
+{
+ "at": "2027-01-01T08:52:39.381821+00:00",
+ "folder": "queue/2027-01-01-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "26c799b8254a",
+  "1403a796d33d",
+  "088bb53e3821"
+ ],
+ "titles": [
+  "Here's what could steer the Fed away from more rate hikes in 2027",
+  "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
+  "Trump raises US auto tariffs on Canada in trade war escalation"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "2027",
+    "away",
+    "could",
+    "fed",
+    "here",
+    "hikes",
+    "more",
+    "rate",
+    "steer",
+    "what"
+   ]
+  },
+  {
+   "cat": "Fiscal",
+   "words": [
+    "budget",
+    "deficit",
+    "fiscal",
+    "fy27",
+    "gdp",
+    "may",
+    "overshoot",
+    "report",
+    "target"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "auto",
+    "canada",
+    "escalation",
+    "raises",
+    "tariffs",
+    "trade",
+    "trump",
+    "war"
+   ]
+  }
+ ]
+}

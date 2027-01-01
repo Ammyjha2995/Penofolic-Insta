@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "1 January 2027",
+ "caption": "Here's what could steer the Fed away from more rate hikes in 2027\n\nThe Daily Brief · 1 January 2027\n\n1. Here's what could steer the Fed away from more rate hikes in 2027 (Forex Factory)\n2. India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report (BusinessLine)\n3. Trump raises US auto tariffs on Canada in trade war escalation (BBC Business)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #RBI #MonetaryPolicy #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "Here's what could steer the Fed away from more rate hikes in 2027",
+   "hook": "Here's what could steer the Fed away from more rate hikes in 2027",
+   "points": [
+    "Here's what could steer the Fed away from more rate hikes in 2027 Forex Factory Traders expect three Fed rate hikes by June as inflation risks rise…"
+   ],
+   "why": "",
+   "category": "Monetary policy",
+   "region": "india",
+   "sources": [
+    "Forex Factory"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkRDTFdYcE5BaWZnREZiSGZ6bDNQMjFmSUk5UndIbUpFRElBd0UwM0Z2UTRkUUZvbHVuaXBzaXpqeVRZSWpEcjVYeG5tZG53QmNYWmpjRjVQUXdlQzlhUEJmcWlrbE9mSm02U3gybUpYSjBpSkRCdm5rX2xJcTFFU1N6bkd3SnFqQkHSAY8BQVVfeXFMTWlfS1dIbU1LQmNMdGR0MVphMS1DU256RjlYV21UNnVWbXJwQnVyYmM3U2NEQ2o1cWNFYTRxMnBLbHpVX3dRV1Jvb1l0NW5Ha2ZvVWxaTGVWUUU4YUFKR05GRzkyZ3UtRW9wVHJpMzNxcnpmd2tLYmNINEVPNTRoOGNMcTNmMVdqVktDVkFqOHc?oc=5",
+   "score": 22.82,
+   "trending": false
+  },
+  {
+   "title": "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
+   "hook": "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
+   "points": [
+    "The pressure on government finances is expected to come mainly from the expenditure side"
+   ],
+   "why": "",
+   "category": "Fiscal",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/indias-fy27-fiscal-deficit-may-overshoot-budget-target-by-03-of-gdp-report/article71879008.ece",
+   "score": 18.01,
+   "trending": false
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "hook": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "points": [
+    "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "world",
+   "sources": [
+    "BBC Business"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "score": 13.09,
+   "trending": false
+  }
+ ]
+}
