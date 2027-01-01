@@ -1,0 +1,29 @@
+{
+ "at": "2027-01-01T21:00:31.698435+00:00",
+ "folder": "queue/2027-01-02-reel",
+ "type": "reel",
+ "status": "drafted",
+ "sigs": [
+  "7f6953f8d130"
+ ],
+ "titles": [
+  "Traders expect three Fed rate hikes by June as inflation risks rise"
+ ],
+ "topics": [
+  {
+   "cat": "Monetary policy",
+   "words": [
+    "expect",
+    "fed",
+    "hikes",
+    "inflation",
+    "june",
+    "rate",
+    "rise",
+    "risks",
+    "three",
+    "traders"
+   ]
+  }
+ ]
+}
