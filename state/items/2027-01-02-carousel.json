@@ -1,0 +1,63 @@
+{
+ "at": "2027-01-02T08:24:12.118960+00:00",
+ "folder": "queue/2027-01-02-carousel",
+ "type": "carousel",
+ "status": "drafted",
+ "sigs": [
+  "bc4507ca3fea",
+  "ea41aa5f1dc5",
+  "0d80af74d7ea"
+ ],
+ "titles": [
+  "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+  "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+  "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold"
+ ],
+ "topics": [
+  {
+   "cat": "Investment",
+   "words": [
+    "focus",
+    "fta",
+    "investment",
+    "investors",
+    "pact",
+    "rules",
+    "shifts",
+    "signing"
+   ]
+  },
+  {
+   "cat": "Trade",
+   "words": [
+    "broad",
+    "budget",
+    "cuts",
+    "duty",
+    "fy28",
+    "input",
+    "may",
+    "overhaul",
+    "skip",
+    "stick",
+    "tariff"
+   ]
+  },
+  {
+   "cat": "Infrastructure",
+   "words": [
+    "add",
+    "amrit",
+    "bharat",
+    "booking",
+    "boost",
+    "capacity",
+    "fold",
+    "railways",
+    "six",
+    "ticket",
+    "trains"
+   ]
+  }
+ ]
+}

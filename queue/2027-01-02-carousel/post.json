@@ -1,0 +1,62 @@
+{
+ "type": "carousel",
+ "date": "2 January 2027",
+ "caption": "After India-EU FTA signing, focus shifts to investment pact and rules for investors\n\nThe Daily Brief · 2 January 2027\n\n1. After India-EU FTA signing, focus shifts to investment pact and rules for investors (Economic Times)\n2. Budget FY28 may skip broad tariff overhaul, stick to input duty cuts (BusinessLine)\n3. Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold (BusinessLine)\n\nSwipe for the numbers and why each one matters.\nWhich story affects you most? Comment 1, 2 or 3 👇\n\nSummaries by Penofolic from public reports. Not investment advice.\n\n#Penofolic #Investment #FDI #IndianEconomy #UPSCEconomy",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg"
+ ],
+ "stories": [
+  {
+   "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+   "hook": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+   "points": [
+    "Attention is shifting to a separate investment protection pact and the domestic rules foreign investors face in India, including in the tobacco…"
+   ],
+   "why": "",
+   "category": "Investment",
+   "region": "india",
+   "sources": [
+    "Economic Times"
+   ],
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+   "score": 18.42,
+   "trending": false
+  },
+  {
+   "title": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+   "hook": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+   "points": [
+    "Sweeping customs tariff reductions not conducive to ongoing FTA negotiations: Sources"
+   ],
+   "why": "",
+   "category": "Trade",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/budget-fy28-may-skip-broad-tariff-overhaul-stick-to-input-duty-cuts/article71879473.ece",
+   "score": 12.67,
+   "trending": false
+  },
+  {
+   "title": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
+   "hook": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
+   "points": [
+    "Union Minister Ashwini Vaishnaw outlined the government’s priorities spanning railway infrastructure, semiconductor manufacturing, smartphone…"
+   ],
+   "why": "",
+   "category": "Infrastructure",
+   "region": "india",
+   "sources": [
+    "BusinessLine"
+   ],
+   "link": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece",
+   "score": 12.31,
+   "trending": false
+  }
+ ]
+}
